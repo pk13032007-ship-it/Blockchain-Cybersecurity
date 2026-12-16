@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield AI",
+  "description": "Predictive analytics and financial cybercrime intelligence command center for authorized law enforcement, banks, and government administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
